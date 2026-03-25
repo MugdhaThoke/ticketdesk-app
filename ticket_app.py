@@ -151,7 +151,9 @@ h1, h2, h3 { font-family: 'Space Mono', monospace; }
     font-size: .88rem;
     margin-bottom: 1rem;
 }
-
+[data-testid="stSidebar"] * {
+    color: #ffffff !important;
+}
 div[data-testid="stHorizontalBlock"] { gap: .75rem; }
 </style>
 """, unsafe_allow_html=True)
